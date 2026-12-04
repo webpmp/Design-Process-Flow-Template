@@ -1,0 +1,10 @@
+{
+  "description": "A visual Design Process Flow Diagram that outlines the critical path of design tasks needed to complete a project. Each task includes short and long duration estimates in days, with totals automatically calculated for both timelines.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
